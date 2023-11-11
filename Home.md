@@ -1,6 +1,6 @@
 ## Welcome to the AI-Model Cards wiki!
 
-<img src="https://modelcards.withgoogle.com/assets/images/landing-page/model_cards_four_hands.jpg" width=840>
+<img src="https://modelcards.withgoogle.com/assets/images/landing-page/model_cards_four_hands.jpg" width=480>
 
 (Image credit: [Google Model Cards](https://modelcards.withgoogle.com/about))
 
